@@ -1,0 +1,50 @@
+{
+  "repo": "huggingface-models-ecosystem-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "Huggingface-Models.parquet",
+      "rows": 5000,
+      "bytes": 13423,
+      "columns": [
+        {
+          "column": "Model_ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Author",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Pipeline_Tag",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Library_Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Downloads",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Likes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Created_At",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Tags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Private",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
