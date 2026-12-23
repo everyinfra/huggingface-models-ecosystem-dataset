@@ -66,7 +66,7 @@ sample = pd.read_csv("data/sample_1k.csv")
 
 ## Query Live Updates Directly from AI Agents & API
 
-Use these Parquet files for historical baselines, and query today's live incremental records straight via [EveryInfra Unified Data API & MCP](https://everyinfra.com/?ref=g3-gh-hfmods-b&utm_source=github&utm_medium=dataset&utm_campaign=huggingface-models-ecosystem-dataset) — Track live open-source AI model adoption across GitHub, Reddit, X, and 121 platforms.
+Use these Parquet files for historical baselines, and query today's live incremental records straight via [EveryInfra Unified Data API & MCP](https://everyinfra.com/?ref=g3-gh-hfmods-b&utm_source=github&utm_medium=dataset&utm_campaign=huggingface-models-ecosystem-dataset) — Track live open-source AI model adoption across GitHub, Reddit, X, and 156 platforms (1,595 APIs).
 
 ```bash
 export EVERYINFRA_API_KEY="your_key"
